@@ -1,1 +1,1 @@
-# 
+Before you do anything in Talend, you will need a database. It doesn't really matter what kind of database as long as it has decent 
