@@ -8,7 +8,9 @@ If you have your database in place and the table is created, you can get started
 2. Add a tJDBCConnection to the canvas. If you have never used the component before, just look at the Talend documentation, it is pretty well documented and a lot of people use it.
 3. I would strongly suggest enabling the autocommit option on the tJDBCConnection, this will make your life a lot easier. You can do a manual commit using the tJDBCCommit, but I tend to forget, so I usually just use autocommit. It is in the advanced tab of the component, if you can’t find it just check the Talend documentation.
 4. Now add a tJDBCUniqRow component to the canvas and place it in your job. The job will just copy your schema and data.
-5. You have two outputs, Uniques and Duplicates. Uniques are unique rows, Duplicates are all the rows that have already been processed.
-6. Put whatever logic you want behind it. 
-7. Don’t forget to propogate your schema and you are ready to run your job!
+5. Select the tJDBCConnection from the component list.
+6. Select a column you want to use to filter on.
+7. You have two outputs, Uniques and Duplicates. Uniques are unique rows, Duplicates are all the rows that have already been processed.
+8. Put whatever logic you want behind it. 
+9. Don’t forget to propogate your schema and you are ready to run your job!
 
